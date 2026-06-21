@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmashElite - Shop Vợt Cầu Lông Chính Hãng</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="bg-premium-950 text-gray-300 font-['Plus_Jakarta_Sans']">
+
+    <header class="bg-premium-900/90 backdrop-blur-md text-white sticky top-0 z-50 border-b border-neutral-800">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-light tracking-widest text-white serif-title">
+                SMASH<span class="text-gold-500 font-normal">ELITE</span>
+            </a>
+            
+            <nav class="hidden md:flex space-x-10 text-xs tracking-widest uppercase font-medium">
+    <a href="index.html" class="text-gold-400 transition">TRANG CHỦ</a>
+    <a href="danhmuc.html" class="hover:text-gold-400 transition">SẢN PHẨM</a>
+    <a href="index.html#flash-sale" class="hover:text-gold-400 transition">FLASH SALE</a>
+    <a href="lienhe.html" class="hover:text-gold-400 transition">LIÊN HỆ</a>
+</nav>
+            
+            <div class="flex items-center space-x-6">
+                <div id="auth-status" class="text-xs tracking-widest uppercase">
+                    <a href="taikhoan.html" class="hover:text-gold-400 transition flex items-center">
+                        <i class="fa-regular fa-user mr-2 text-gold-500"></i> ĐĂNG NHẬP
+                    </a>
+                </div>
+                
+                <button onclick="toggleCart()" class="relative hover:text-gold-400 transition">
+                    <i class="fa-solid fa-bag-shopping text-lg"></i>
+                    <span id="cart-count" class="absolute -top-2 -right-2 bg-gold-500 text-premium-950 text-[9px] font-bold rounded-full h-4 w-4 flex items-center justify-center">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="relative h-[70vh] flex items-center justify-center bg-cover bg-center" style="background-image: linear-gradient(to bottom, rgba(5,5,5,0.3), rgba(5,5,5,0.95)), url('../IMG/BackGround.jpg');">
+           <div class="text-center max-w-3xl px-6">
+    <span class="text-gold-400 text-xs uppercase tracking-[0.4em] font-semibold mb-4 block">SHOP VỢT CẦU LÔNG CHÍNH HÃNG</span>
+    
+    <h1 class="text-6xl md:text-8xl font-extralight text-white mb-6 tracking-widest leading-tight serif-title uppercase">
+        SMASH<span class="text-gold-500 font-normal">ELITE</span>
+    </h1>
+    
+    <p class="text-sm md:text-base text-neutral-400 font-light max-w-xl mx-auto mb-10 tracking-wider leading-relaxed">
+        Nơi hội tụ những sản phẩm vợt cầu lông phiên bản giới hạn, được dành riêng cho những tay vợt theo đuổi sự đam mê.
+    </p>
+                <a href="#products-section" class="btn-luxury px-8 py-3.5 inline-block text-xs">XEM NGAY</a>
+            </div>
+        </section>
+
+        <section id="products-section" class="container mx-auto px-6 py-20">
+            <div class="text-center mb-16">
+                <h2 class="text-2xl md:text-3xl font-light text-white tracking-widest serif-title uppercase mb-3">SẢN PHẨM NỔI BẬT</h2>
+                <div class="h-[1px] w-12 bg-gold-500 mx-auto"></div>
+            </div>
+            
+            <div id="product-list" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+</div>
+        </section>
+    </main>
+
+    <div id="cart-sidebar" class="fixed top-0 right-0 h-full w-full sm:w-[400px] bg-premium-900 border-l border-neutral-800 shadow-2xl z-50 transform translate-x-full transition-transform duration-500 ease-in-out flex flex-col">
+        <div class="p-6 bg-premium-950 border-b border-neutral-800 flex justify-between items-center">
+            <h3 class="text-lg font-light tracking-widest text-white serif-title uppercase"><i class="fa-solid fa-bag-shopping text-gold-400 mr-3"></i>Túi Mua Sắm</h3>
+            <button onclick="toggleCart()" class="text-2xl text-neutral-400 hover:text-white transition">&times;</button>
+        </div>
+        
+        <div id="cart-items" class="p-6 flex-1 overflow-y-auto space-y-4">
+            </div>
+
+        <div class="p-6 border-t border-neutral-800 bg-premium-950">
+            <div class="flex justify-between items-center mb-6">
+                <span class="text-xs uppercase tracking-widest text-neutral-400">Giá trị đơn hàng:</span>
+                <span id="cart-total" class="text-lg font-semibold text-gold-500">0 đ</span>
+            </div>
+            <button onclick="checkout()" class="w-full bg-gold-500 text-premium-950 font-medium text-xs uppercase tracking-widest py-4 transition hover:bg-gold-600">
+                Tiến Hành Thanh Toán
+            </button>
+        </div>
+    </div>
+
+    <script src="../js/product.js"></script>
+    <script src="../js/script.js"></script>
+</body>
+</html>
